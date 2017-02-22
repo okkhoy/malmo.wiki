@@ -102,3 +102,8 @@ The instructions here are very similar to the [build_windows.md](https://github.
     1. Run all the tests.
     2. Change the version number in CMakeLists.txt and Minecraft/src/main/java/com/microsoft/Malmo/MalmoMod.java, and commit.
     3. `msbuild PACKAGE.vcxproj /p:Configuration=Release`
+
+13. **If you have a machine with limited RAM**
+    - Find the line `exec.jvmArgs(["-Dfml.coreMods.load=com.microsoft.Malmo.OverclockingPlugin","-Xmx2G"])` in `build -> install -> Minecraft -> build.gradle` file
+    - Change it to: `exec.jvmArgs(["-Dfml.coreMods.load=com.microsoft.Malmo.OverclockingPlugin","-Xmx1G"])`
+    - This may not be a problem with 32-bit Linux, as we can enable PAE on that one!
