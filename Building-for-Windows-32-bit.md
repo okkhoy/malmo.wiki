@@ -1,5 +1,3 @@
-# Building for Windows 32-bit 
-
 If you are one of these people like me who is stuck with a 32-bit machine (or for some weird reason, like me, the OEM Windows you get on your new laptop is a 32-bit Windows 10) you will need to build an use a 32-bit version of Malmo.
 If you notice, the [release page](https://github.com/Microsoft/malmo/releases) contains only 64-bit builds. 
 
